@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/chronosleb/.github/main/profile/assets/banner.png" alt="Chronos, independent engineering laboratory, Lebanon: build what stays" width="100%">
+  <a href="https://chronosleb.com"><img src="https://raw.githubusercontent.com/chronosleb/.github/main/profile/assets/banner.png" alt="Chronos, Lebanese engineering lab and startup incubator: Build it here" width="100%"></a>
 </p>
 
 **Chronos is a Lebanese engineering lab that incubates projects, startups and
-initiatives, accumulating time and effort into a productive society.** We support students through their final-year projects, and teach
-the practical engineering skills it takes to ship.
+initiatives, accumulating time and effort into a productive society.** The lab
+is in Beirut, and online at [chronosleb.com](https://chronosleb.com).
 
 ### Why we exist
 
-Lebanon has no shortage of talent. What it lacks is production. Too much of
-our economy runs on consuming and importing, and too little on making. Final-year
-projects end up in a drawer, good ideas stay ideas, and skilled people leave
-to build somewhere else.
+Lebanon does not lack talent; it lacks institutions that let expertise
+compound instead of leaving. When expertise cannot find a place to develop and
+produce, too many young people seek their futures elsewhere.
 
-We want a productive society: one that makes things of real value, here. That
-starts with people who know how to build, and with a place where they can.
+We work toward a society that can build its future: one that makes things of
+real value, here. That starts with people who know how to build, and with a
+place where they can.
 
 ### What we do
 
 | | |
 |---|---|
-| **Incubate projects and startups** | We help early teams turn an idea into a working product, with technical direction, architecture and code review, and a place to build it. |
-| **Support students** | Hands-on technical support for final-year projects (FYPs) and side projects, from choosing a stack to shipping something that works. We help you build your project; we don't build it for you. |
-| **Teach practical skills** | Workshops and mentoring on what real engineering work needs: version control, code review, testing, deployment and security. |
+| **[Incubate projects and startups](https://chronosleb.com/projects/)** | University projects we turn into viable products, and our own ideas that become new startups in Lebanon, for local and export markets. |
+| **[Engineering services](https://chronosleb.com/services/)** | Software, mechanical design, electronics and robotics, 3D printing and custom engineering, for businesses and projects. What the services earn goes back into the lab. |
+| **[Programs](https://chronosleb.com/programs/)** | Hands-on training: the Pre-University Program for grades 11–12, and Applied Skills Training for students and graduates. |
 | **Build in the open** | Wherever we can, our work is open source, so others can learn from it and build on it. |
 
 ### Why "Chronos"
@@ -44,9 +44,11 @@ and [code of conduct](https://github.com/chronosleb/.github/blob/main/CODE_OF_CO
 
 ### Get involved
 
-- **Students:** working on an FYP or a side project and want technical support?
 - **Founders:** have an early idea you want to build properly?
+- **Students:** want technical support for your
+  [final-year project](https://chronosleb.com/final-year-projects/)?
+- **Businesses:** need something designed, built or automated?
 - **Engineers:** want to mentor and help build what comes next?
 
-[Get in touch](https://github.com/chronosleb/.github/issues/new/choose).
-<!-- TODO before merging: add a contact email or website here. -->
+[Get in touch](https://chronosleb.com/contact/), or write to
+[team@chronosleb.com](mailto:team@chronosleb.com).

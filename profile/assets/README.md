@@ -7,4 +7,5 @@ Copies from [chronosleb/brand](https://github.com/chronosleb/brand):
 | `banner.png`, `banner.svg` | `templates/github-banner-1280x400.*` |
 | `logo.png`, `logo.svg` | `logo/icons/avatar-dark-1024.png`, `avatar-dark.svg` (also the organisation's profile picture) |
 
-Change them in the brand kit first, then copy them here.
+Change them in the brand kit first, then copy them here. The kit's
+`scripts/check_website.py --github` says when they differ.
