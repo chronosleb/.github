@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://chronosleb.com"><img src="https://raw.githubusercontent.com/chronosleb/.github/main/profile/assets/banner.png" alt="Chronos, Lebanese engineering lab and startup incubator: Build it here" width="100%"></a>
+  <a href="https://chronosleb.com"><img src="https://raw.githubusercontent.com/chronosleb/.github/main/profile/assets/banner.png" alt="Chronos, Lebanese engineering lab and startup incubator: This room is full of people who stayed" width="100%"></a>
 </p>
 
 **Chronos is a Lebanese engineering lab that incubates projects, startups and
